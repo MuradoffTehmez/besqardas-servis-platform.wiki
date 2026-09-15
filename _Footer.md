@@ -1,0 +1,1 @@
+Beş Qardaş Servis Platforması · Phase 1 frontend demo · [Repository](https://github.com/MuradoffTehmez/besqardas-servis-platform) · [Security](https://github.com/MuradoffTehmez/besqardas-servis-platform/security/policy)
